@@ -1,0 +1,28 @@
+# Ficheiro .gitignore para o projeto Backend (Python/Flask)
+
+# Ambiente Virtual do Python
+# Esta é a linha mais importante para evitar enviar centenas de ficheiros.
+venv/
+/venv/
+.venv/
+*/venv/
+
+# Ficheiros de cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ficheiros de ambiente - NUNCA ENVIE CHAVES DE API!
+.env
+.env.*
+!.env.example
+
+# Ficheiros de cache do editor e do sistema operativo
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Logs
+*.log
